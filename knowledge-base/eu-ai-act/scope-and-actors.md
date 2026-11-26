@@ -12,7 +12,7 @@ Eine Vorbereitung, die nicht weiß, wer fragt, bereitet das Falsche vor.
 | Zertifizierer, Prüfer | Auftrag, Normen | je Auftrag | branchenabhängig |
 | interne Revision | Auftrag | je Auftrag | größenabhängig |
 
-Die Reihenfolge ist nach Wahrscheinlichkeit sortiert. Für die meisten Organisationen kommt die erste Prüfung von einem **Kunden** — und sie kommt ohne Vorwarnung, mitten im Vertriebsgespräch.
+Die Reihenfolge ist nach Wahrscheinlichkeit sortiert. Für die meisten Organisationen kommt die erste Prüfung von einem **Kunden** – und sie kommt ohne Vorwarnung, mitten im Vertriebsgespräch.
 
 **Folge:** Eine Nachweismappe, die nur AI-Act-Pflichten enthält, deckt den wahrscheinlicheren Prüfungsgegenstand nicht ab. Die DSGVO-Abschnitte gehören hinein, nicht nachgelagert.
 
@@ -22,7 +22,7 @@ Vier Fragen, in jeder Beschaffungsprüfung:
 
 1. Welche Funktionen verwenden KI?
 2. Welches Modell liegt zugrunde, von wem, in welcher Version?
-3. Werden unsere Daten zum Training verwendet — und wo steht das?
+3. Werden unsere Daten zum Training verwendet – und wo steht das?
 4. Wie erfahren wir von Änderungen am Modell?
 
 Dazu AVV, Unterauftragsverarbeiterliste, Verarbeitungsort, TOMs, Löschkonzept und zunehmend: Protokollzugang und Kennzahlen, die der Kunde für **seinen eigenen** Art.-14-Nachweis braucht.
@@ -37,30 +37,30 @@ Dazu AVV, Unterauftragsverarbeiterliste, Verarbeitungsort, TOMs, Löschkonzept u
 | Art.-5-Prüfung, Art.-4-Schulung, Art.-50-Kennzeichnung | ja | ja |
 | Nachweisregister | ja | ja |
 | Protokolle (Art. 26) | ja | ja |
-| Verwendung nach Betriebsanleitung | ja | — |
-| Grundrechte-Folgenabschätzung (Art. 27) | in bestimmten Fällen | — |
-| **Risikomanagement (Art. 9)** | — | ja |
-| **Technische Dokumentation (Anhang IV)** | — | ja |
-| **Qualitätsmanagement (Art. 17)** | — | ja |
-| **Konformitätserklärung, Registrierung** | — | ja |
-| **Art.-72-Berichte** | — | ja |
+| Verwendung nach Betriebsanleitung | ja | – |
+| Grundrechte-Folgenabschätzung (Art. 27) | in bestimmten Fällen | – |
+| **Risikomanagement (Art. 9)** | – | ja |
+| **Technische Dokumentation (Anhang IV)** | – | ja |
+| **Qualitätsmanagement (Art. 17)** | – | ja |
+| **Konformitätserklärung, Registrierung** | – | ja |
+| **Art.-72-Berichte** | – | ja |
 
 Die fünf fett markierten Zeilen sind der Grund, warum die Rollenfrage in der Mappe vorne steht: Wer sie falsch beantwortet hat, bereitet fünf Pflichten nicht vor, nach denen gefragt wird.
 
-**Und die Frage, die eine Prüfung dazu stellt:** Haben Sie Art. 25 geprüft? Ein geprüftes Nein mit Datum ist ein Nachweis. Ein leeres Feld lädt zur Nachfrage ein, wofür das System eingesetzt wird — und dann wird die Rollenfrage von außen gestellt.
+**Und die Frage, die eine Prüfung dazu stellt:** Haben Sie Art. 25 geprüft? Ein geprüftes Nein mit Datum ist ein Nachweis. Ein leeres Feld lädt zur Nachfrage ein, wofür das System eingesetzt wird – und dann wird die Rollenfrage von außen gestellt.
 
 ## Wer im Haus antwortet
 
 | Rolle | Beantwortet |
 |---|---|
-| **Ansprechpartner der Mappe** | Struktur, Fundorte, Stand — mit Namen auf dem Deckblatt |
+| **Ansprechpartner der Mappe** | Struktur, Fundorte, Stand – mit Namen auf dem Deckblatt |
 | Fachbereich (Eigentümer) | Einsatzzweck, tatsächliche Nutzung, Aufsichtspraxis |
 | Entwicklung oder IT | Modell, Version, Testergebnisse, Protokolle |
 | Compliance oder Recht | Einstufung, Rolle, Begründungen |
 | Datenschutz | Verarbeitungsverzeichnis, Rechtsgrundlagen, AVV |
 | Geschäftsführung | Entscheidungen über Weiterbetrieb mit offenen Befunden |
 
-Die letzte Zeile ist die, die in Prüfungen unangenehm wird, wenn sie nicht vorbereitet ist. Die Frage „warum läuft das System weiter, obwohl dieser Befund seit acht Monaten offen ist" ist eine Frage an die Leitung, nicht an die Compliance — und sie ist beantwortbar, wenn die Entscheidung mit Person und Datum festgehalten wurde.
+Die letzte Zeile ist die, die in Prüfungen unangenehm wird, wenn sie nicht vorbereitet ist. Die Frage „warum läuft das System weiter, obwohl dieser Befund seit acht Monaten offen ist" ist eine Frage an die Leitung, nicht an die Compliance – und sie ist beantwortbar, wenn die Entscheidung mit Person und Datum festgehalten wurde.
 
 ## Die Vorbereitung des Gesprächs
 

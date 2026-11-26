@@ -29,7 +29,7 @@ Diese acht Signale ergeben eine brauchbare Fortschrittszahl. Sie zeigt, ob die A
 | ob die Aufsicht tatsächlich ausgeübt wird | nur die Kennzahl über geänderte Ausgaben zeigt das |
 | ob das Register **vollständig** ist | nur das Suchprotokoll zeigt das |
 
-Die letzte Zeile ist die wichtigste Einschränkung: Ein Reifegrad kann nur über die Systeme rechnen, die im Register stehen. Eine Organisation mit fünf von acht Systemen im Register und perfekter Pflege erreicht 100 % — und hat drei Systeme, über die niemand etwas sagen kann.
+Die letzte Zeile ist die wichtigste Einschränkung: Ein Reifegrad kann nur über die Systeme rechnen, die im Register stehen. Eine Organisation mit fünf von acht Systemen im Register und perfekter Pflege erreicht 100 % – und hat drei Systeme, über die niemand etwas sagen kann.
 
 **Deshalb ist der Nenner die eigentliche Frage, und der Reifegrad beantwortet sie nicht.**
 
@@ -43,7 +43,7 @@ Die letzte Zeile ist die wichtigste Einschränkung: Ein Reifegrad kann nur über
 | nicht auf 100 % auslegen | ein Wert, der 100 % erreichen kann, wird darauf optimiert |
 | Qualitätssignale nicht einrechnen, sondern **daneben** stellen | eine Zahl, die Bewertungen enthält, ist nicht reproduzierbar |
 
-Die vierte Regel ist die unbequemste. Ein Reifegrad, der 100 % erreichen kann, erzeugt Druck, Felder zu füllen — und gefüllte Felder sind nicht richtige Felder. Wer die Zahl bei 85 % deckelt und den Rest als dauerhafte Restunsicherheit ausweist, bekommt bessere Daten.
+Die vierte Regel ist die unbequemste. Ein Reifegrad, der 100 % erreichen kann, erzeugt Druck, Felder zu füllen – und gefüllte Felder sind nicht richtige Felder. Wer die Zahl bei 85 % deckelt und den Rest als dauerhafte Restunsicherheit ausweist, bekommt bessere Daten.
 
 ## Was neben die Zahl gehört
 
@@ -56,7 +56,7 @@ Vier Angaben, die ein Reifegrad nicht enthalten kann und die zusammen mit ihm vo
 | **Zahl der geänderten Ausgaben** je System | ob Aufsicht stattfindet |
 | **mehrfach verschobene Lücken** | wo eine Entscheidung fehlt |
 
-Diese vier sind zusammen aussagekräftiger als jeder Reifegrad — und drei davon lassen sich in einer Stunde erheben.
+Diese vier sind zusammen aussagekräftiger als jeder Reifegrad – und drei davon lassen sich in einer Stunde erheben.
 
 ## Was der Leitung vorgelegt wird
 
@@ -67,7 +67,7 @@ Nicht die Zahl allein. Fünf Zeilen:
 | Erfasste Einsatzzwecke | 14, aus 5 Quellen gesucht, Suchprotokoll vorhanden |
 | davon eingestuft | 9 |
 | offene Lücken | 11, davon 3 bei heute anwendbaren Pflichten |
-| mehrfach verschoben | 2 — Entscheidung erforderlich |
+| mehrfach verschoben | 2 – Entscheidung erforderlich |
 | Vorlegbarkeit | 3 Nachweise angefordert, 8 / 25 / nicht gefunden Minuten |
 
 Die vierte Zeile erzwingt eine Entscheidung. Die fünfte erzeugt meist mehr Bewegung als jede Prozentzahl, weil sie konkret ist.

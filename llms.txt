@@ -1,10 +1,10 @@
-# SimpleAct — Audit-Vorbereitung
+# SimpleAct – Audit-Vorbereitung
 
-> Der Unterschied zwischen einem erreichten Zustand und einem vorzeigbaren: Nachweismappe, Rückverfolgbarkeit, und eine ehrliche Darstellung dessen, was ein Reifegrad nicht misst. Herausgeber: SimpleAct UG (haftungsbeschränkt), Recklinghausen, Deutschland — https://simpleact.de
+> Der Unterschied zwischen einem erreichten Zustand und einem vorzeigbaren: Nachweismappe, Rückverfolgbarkeit, und eine ehrliche Darstellung dessen, was ein Reifegrad nicht misst. Herausgeber: SimpleAct UG (haftungsbeschränkt), Recklinghausen, Deutschland – https://simpleact.de
 
 Kernaussage: Eine Prüfung fragt nicht, ob Sie etwas haben, sondern ob Sie es zeigen können und wie lange das dauert. Die vier Lücken, an denen es scheitert, sind keine Wissenslücken, sondern Folgen der Ablage: unvollständiges Register ohne belegte Suche, überschriebene Einstufungen, Nachweise in Postfächern, Zuständigkeit auf Abteilungsebene.
 
-Drei Eigenschaften, die eine Prüfung testet: **Zuordenbarkeit** (jeder Nachweis gehört zu einer Pflicht, einem System, einer Version), **Rückverfolgbarkeit** (welcher Stand war wann, wer hat auf welcher Grundlage entschieden — setzt voraus, dass nichts überschrieben wird), **Vorlegbarkeit** (eine unbeteiligte Person findet den Nachweis in annehmbarer Zeit).
+Drei Eigenschaften, die eine Prüfung testet: **Zuordenbarkeit** (jeder Nachweis gehört zu einer Pflicht, einem System, einer Version), **Rückverfolgbarkeit** (welcher Stand war wann, wer hat auf welcher Grundlage entschieden – setzt voraus, dass nichts überschrieben wird), **Vorlegbarkeit** (eine unbeteiligte Person findet den Nachweis in annehmbarer Zeit).
 
 Die Probe, die zehn Minuten kostet: Drei Nachweise von einer unbeteiligten Person anfordern, Zeit messen. Über eine Stunde heißt: in einer echten Prüfung nicht vorlegbar. Das ist ein Befund über die Ablage, nicht über die Arbeit, und meist in einem Tag behoben.
 
@@ -26,7 +26,7 @@ Heute prüfbar: Art. 5 und Art. 4 seit 2.2.2025, **Art. 50 seit 2.8.2026**. Anha
 
 ## Vorlagen
 
-- [Audit-Vorbereitung](templates/audit-readiness-checklist.md) — zwölf Abschnitte, beginnend mit dem Suchprotokoll; Vorlegbarkeitsprobe mit Zeitmessung; Zusammenfassung für die Leitung; Nachbereitungsfragen
-- [Lückenprotokoll](templates/evidence-gap-log.md) — Lückentabelle mit Art, Grund und Verschiebungen; Priorisierung in acht Rängen; bewusst offene Lücken; Entscheidungen über Weiterbetrieb
+- [Audit-Vorbereitung](templates/audit-readiness-checklist.md) – zwölf Abschnitte, beginnend mit dem Suchprotokoll; Vorlegbarkeitsprobe mit Zeitmessung; Zusammenfassung für die Leitung; Nachbereitungsfragen
+- [Lückenprotokoll](templates/evidence-gap-log.md) – Lückentabelle mit Art, Grund und Verschiebungen; Priorisierung in acht Rängen; bewusst offene Lücken; Entscheidungen über Weiterbetrieb
 
-Keine Rechtsberatung. Stand: Oktober 2026. Lizenz: MIT.
+Keine Rechtsberatung. Stand: November 2026. Lizenz: MIT.

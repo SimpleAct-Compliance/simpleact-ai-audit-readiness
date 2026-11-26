@@ -1,6 +1,6 @@
 # Woher die Nachweise kommen
 
-Eine Prüfungsvorbereitung erzeugt keine Nachweise. Sie sammelt sie, stellt fest, dass drei fehlen, und macht daraus eine Lückenliste. Wer das anders anlegt, schreibt in zwei Wochen Unterlagen und legt sie als Nachweise vor — und das fällt auf.
+Eine Prüfungsvorbereitung erzeugt keine Nachweise. Sie sammelt sie, stellt fest, dass drei fehlen, und macht daraus eine Lückenliste. Wer das anders anlegt, schreibt in zwei Wochen Unterlagen und legt sie als Nachweise vor – und das fällt auf.
 
 ## Was die Register liefern müssen
 
@@ -16,7 +16,7 @@ Eine Prüfungsvorbereitung erzeugt keine Nachweise. Sie sammelt sie, stellt fest
 
 Das **Suchprotokoll** ist der Teil, der am häufigsten fehlt und am schwersten nachzuholen ist: Es belegt, aus welchen Quellen gesucht wurde, und ist die Antwort auf die erste Frage jeder Prüfung.
 
-Nachträglich lässt es sich nur als Momentaufnahme erstellen — „am 2.10.2026 aus fünf Quellen gesucht" ist ein gültiger Nachweis, aber er belegt nichts über die zwölf Monate davor.
+Nachträglich lässt es sich nur als Momentaufnahme erstellen – „am 2.10.2026 aus fünf Quellen gesucht" ist ein gültiger Nachweis, aber er belegt nichts über die zwölf Monate davor.
 
 ## Wer die Vorbereitung verantwortet
 
@@ -27,7 +27,7 @@ Nachträglich lässt es sich nur als Momentaufnahme erstellen — „am 2.10.202
 | **Prüfer der Mappe** | eine Person, die **nicht** zugeliefert hat; macht die Vorlegbarkeitsprobe |
 | Leitung | entscheidet über Weiterbetrieb mit offenen Befunden |
 
-Die dritte Zeile ist die, die den Unterschied macht. Wer seine eigene Mappe prüft, sieht, was er hineingelegt hat, und nicht, was fehlt. Diese Rolle kann extern besetzt werden — ein Steuerberater oder externer Datenschutzbeauftragter, der drei Nachweise anfordert und die Zeit misst, leistet in einer Stunde mehr als eine Woche Eigenkontrolle.
+Die dritte Zeile ist die, die den Unterschied macht. Wer seine eigene Mappe prüft, sieht, was er hineingelegt hat, und nicht, was fehlt. Diese Rolle kann extern besetzt werden – ein Steuerberater oder externer Datenschutzbeauftragter, der drei Nachweise anfordert und die Zeit misst, leistet in einer Stunde mehr als eine Woche Eigenkontrolle.
 
 ## Die Ablage entscheidet über die Vorlegbarkeit
 
@@ -39,7 +39,7 @@ Die dritte Zeile ist die, die den Unterschied macht. Wer seine eigene Mappe prü
 | Repository mit Verweisen aus dem Nachweisregister | vorlegbar |
 | Fachanwendung mit Zuständen und Export | vorlegbar |
 
-Die erste Zeile ist der häufigste Ausgangszustand und das billigste Problem: Ein Nachweis, der in einem Postfach liegt, existiert — vorliegen tut er nicht. Die Behebung ist meist ein Tag Arbeit und hebt die Prüfungsfestigkeit mehr als jede inhaltliche Maßnahme.
+Die erste Zeile ist der häufigste Ausgangszustand und das billigste Problem: Ein Nachweis, der in einem Postfach liegt, existiert – vorliegen tut er nicht. Die Behebung ist meist ein Tag Arbeit und hebt die Prüfungsfestigkeit mehr als jede inhaltliche Maßnahme.
 
 ## Was laufend passieren muss, damit die Vorbereitung kurz bleibt
 
@@ -52,7 +52,7 @@ Eine Prüfungsvorbereitung, die bei null anfängt, dauert Wochen. Eine, die auf 
 | **Fundort** im Nachweisregister führen | die Suche |
 | Prüfungen protokollieren, auch ohne Befund | den Nachweis laufender Pflege, der nicht nachholbar ist |
 
-Die letzte Zeile ist die, die sich am wenigsten nachholen lässt. Die Reihe der Prüfprotokolle über zwölf Monate belegt, dass fortlaufend geprüft wurde — und sie kann nicht rückwirkend entstehen, ohne dass das auffällt.
+Die letzte Zeile ist die, die sich am wenigsten nachholen lässt. Die Reihe der Prüfprotokolle über zwölf Monate belegt, dass fortlaufend geprüft wurde – und sie kann nicht rückwirkend entstehen, ohne dass das auffällt.
 
 ## Was nach der Prüfung passieren muss
 

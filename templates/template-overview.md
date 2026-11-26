@@ -9,11 +9,11 @@ Das Lückenprotokoll ist das wichtigere der beiden. Die Prüfliste wird einmal d
 
 ## Die drei Dinge, die diese Vorlagen anders machen
 
-**Die Vorlegbarkeitsprobe.** Drei Nachweise werden von einer unbeteiligten Person angefordert, die Zeit wird gemessen. Über eine Stunde heißt: in einer echten Prüfung nicht vorlegbar. Diese Probe kostet zehn Minuten und sagt mehr über die Prüfungsfestigkeit als jede Vollständigkeitszählung — und sie ist die einzige Maßnahme hier, die man vor dem Mittagessen erledigen kann.
+**Die Vorlegbarkeitsprobe.** Drei Nachweise werden von einer unbeteiligten Person angefordert, die Zeit wird gemessen. Über eine Stunde heißt: in einer echten Prüfung nicht vorlegbar. Diese Probe kostet zehn Minuten und sagt mehr über die Prüfungsfestigkeit als jede Vollständigkeitszählung – und sie ist die einzige Maßnahme hier, die man vor dem Mittagessen erledigen kann.
 
 **Die Spalte „Verschiebungen".** Ein Befund, der dreimal verschoben wurde, ist keine offene Aufgabe mehr, sondern eine Entscheidung, die niemand ausgesprochen hat. Ohne diese Spalte bleibt das unsichtbar.
 
-**Die Tabelle „Entscheidungen über Weiterbetrieb".** Sie bleibt in der Praxis leer, obwohl die Entscheidungen getroffen werden — stillschweigend. Sie zu führen ist die Maßnahme, die in einer Prüfung am meisten wert ist.
+**Die Tabelle „Entscheidungen über Weiterbetrieb".** Sie bleibt in der Praxis leer, obwohl die Entscheidungen getroffen werden – stillschweigend. Sie zu führen ist die Maßnahme, die in einer Prüfung am meisten wert ist.
 
 ## Wer prüft
 
@@ -23,11 +23,11 @@ Diese Rolle lässt sich extern besetzen. Ein Steuerberater oder externer Datensc
 
 ## Reihenfolge beim ersten Mal
 
-1. **Abschnitt 1 der Prüfliste** — das Suchprotokoll. Ohne belegbaren Nenner ist alles Weitere eine Behauptung.
-2. **Abschnitt 6** — die Vorlegbarkeitsprobe. Sie findet in zehn Minuten die billigsten Lücken.
-3. **Abschnitt 3** — was heute prüfbar ist: Art. 5, Art. 4, Art. 50.
+1. **Abschnitt 1 der Prüfliste** – das Suchprotokoll. Ohne belegbaren Nenner ist alles Weitere eine Behauptung.
+2. **Abschnitt 6** – die Vorlegbarkeitsprobe. Sie findet in zehn Minuten die billigsten Lücken.
+3. **Abschnitt 3** – was heute prüfbar ist: Art. 5, Art. 4, Art. 50.
 4. Den Rest der Liste.
-5. **Lückenprotokoll** anlegen und terminieren — nicht erst, wenn die Liste fertig ist.
+5. **Lückenprotokoll** anlegen und terminieren – nicht erst, wenn die Liste fertig ist.
 
 Schritt 2 vor Schritt 3 ist bewusst: Die Probe kostet nichts und verändert oft die Reihenfolge der restlichen Arbeit.
 
@@ -39,11 +39,11 @@ Schritt 2 vor Schritt 3 ist bewusst: Die Probe kostet nichts und verändert oft 
 | Musterantworten für Prüfungsfragen | sie verführen zu Antworten, die nicht zum eigenen Zustand passen |
 | eine Mustermappe mit Beispielinhalt | sie wird übernommen, und übernommene Inhalte fallen auf |
 
-Zum ersten Punkt: Der Reifegrad ist in [audit-readiness-score.md](../knowledge-base/eu-ai-act/audit-readiness-score.md) beschrieben, einschließlich der fünf Regeln, ihn ehrlich zu bauen — und der drei Lagen, in denen er die Arbeit verschlechtert.
+Zum ersten Punkt: Der Reifegrad ist in [audit-readiness-score.md](../knowledge-base/eu-ai-act/audit-readiness-score.md) beschrieben, einschließlich der fünf Regeln, ihn ehrlich zu bauen – und der drei Lagen, in denen er die Arbeit verschlechtert.
 
 ## Format
 
-Markdown, damit die **Reihe** erhalten bleibt. Bei einer Prüfungsvorbereitung ist das inhaltlich wesentlich: Die Folge der Prüflisten und Lückenprotokolle über zwölf Monate belegt, dass fortlaufend gearbeitet wurde. Ein einzelnes aktuelles Dokument kann am Vortag entstanden sein — und genau das wird eine Prüfung annehmen.
+Markdown, damit die **Reihe** erhalten bleibt. Bei einer Prüfungsvorbereitung ist das inhaltlich wesentlich: Die Folge der Prüflisten und Lückenprotokolle über zwölf Monate belegt, dass fortlaufend gearbeitet wurde. Ein einzelnes aktuelles Dokument kann am Vortag entstanden sein – und genau das wird eine Prüfung annehmen.
 
 ## Weiter
 

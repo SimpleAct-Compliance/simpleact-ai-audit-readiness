@@ -1,6 +1,6 @@
 # Vorlage: Lückenprotokoll
 
-Das wichtigste Dokument der Vorbereitung. Eine Mappe ohne Lückenprotokoll wirkt vollständig und ist es nicht — und wenn eine Prüfung dann eine unbenannte Lücke findet, lautet der Befund: **Die Organisation kennt ihre Lücken nicht.**
+Das wichtigste Dokument der Vorbereitung. Eine Mappe ohne Lückenprotokoll wirkt vollständig und ist es nicht – und wenn eine Prüfung dann eine unbenannte Lücke findet, lautet der Befund: **Die Organisation kennt ihre Lücken nicht.**
 
 **Gegenstand:** ___  **Stand:** ___  **Geführt durch:** ___
 
@@ -25,13 +25,13 @@ Das wichtigste Dokument der Vorbereitung. Eine Mappe ohne Lückenprotokoll wirkt
 | **Z** Zustand fehlt | die Maßnahme selbst fehlt | Wochen |
 | **D** liegt bei Dritten | Anbieter liefert nicht | **nicht selbst schließbar** |
 
-Art **D** wird am häufigsten falsch behandelt: als eigene Lücke geführt und monatelang verschoben. Richtig ist, sie als **Befund gegen den Anbieter** zu dokumentieren — mit Datum der Anfrage und seiner Antwort — und in die Beschaffung zu geben.
+Art **D** wird am häufigsten falsch behandelt: als eigene Lücke geführt und monatelang verschoben. Richtig ist, sie als **Befund gegen den Anbieter** zu dokumentieren – mit Datum der Anfrage und seiner Antwort – und in die Beschaffung zu geben.
 
 **Grund.** Die wertvollste Spalte. Sie unterscheidet eine erkannte von einer vergessenen Lücke. „Anbieter gibt die Trainingsdatenherkunft nicht heraus, angefragt am 12.9.2026, keine Antwort" ist ein Grund. Ein leeres Feld ist keiner.
 
-**Verschiebungen.** Die Spalte, die fast überall fehlt. Ein Befund, der dreimal verschoben wurde, ist keine offene Aufgabe mehr, sondern eine **Entscheidung, die niemand ausgesprochen hat**. Meist bedeutet es, dass die zuständige Person die Zeit nicht hat — dann ist die richtige Maßnahme eine Ressourcenentscheidung, nicht eine vierte Verschiebung.
+**Verschiebungen.** Die Spalte, die fast überall fehlt. Ein Befund, der dreimal verschoben wurde, ist keine offene Aufgabe mehr, sondern eine **Entscheidung, die niemand ausgesprochen hat**. Meist bedeutet es, dass die zuständige Person die Zeit nicht hat – dann ist die richtige Maßnahme eine Ressourcenentscheidung, nicht eine vierte Verschiebung.
 
-**Sperrt Betrieb?** Bei einem Art.-5-Treffer ist die Antwort nicht abwägbar. Bei allem anderen schon — und jede Abwägung gehört unten als Entscheidung festgehalten.
+**Sperrt Betrieb?** Bei einem Art.-5-Treffer ist die Antwort nicht abwägbar. Bei allem anderen schon – und jede Abwägung gehört unten als Entscheidung festgehalten.
 
 ---
 
@@ -48,7 +48,7 @@ Reihenfolge nach Fälligkeit und Wirkung, nicht nach Aufwand:
 | 5 | Art. 4 Schulung fehlt | anwendbar seit 2.2.2025 |
 | 6 | Aufsicht nicht ausübbar | materiell; die Kennzahl zeigt es |
 | 7 | Einstufungen ohne Begründung oder Annahmen | nachholbar, aber mühsam |
-| 8 | Anhang IV unvollständig | erst ab 2.12.2027 — **aber vier Abschnitte nicht nachholbar** |
+| 8 | Anhang IV unvollständig | erst ab 2.12.2027 – **aber vier Abschnitte nicht nachholbar** |
 
 Rang 8 gehört nach unten und ist trotzdem nicht aufschiebbar: Entwurfsentscheidungen, Datenherkunft, Testergebnisse und Änderungsverlauf entstehen laufend oder gar nicht.
 
@@ -74,7 +74,7 @@ Drei zulässige Begründungen: Die Pflicht wird erst später anwendbar und ist n
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-Diese Tabelle bleibt in der Praxis meist leer, obwohl die Entscheidungen getroffen werden — stillschweigend. Sie zu führen ist die Maßnahme, die in einer Prüfung am meisten wert ist: Die Frage „warum läuft das System weiter, obwohl dieser Befund seit acht Monaten offen ist" ist beantwortbar, wenn sie hier steht.
+Diese Tabelle bleibt in der Praxis meist leer, obwohl die Entscheidungen getroffen werden – stillschweigend. Sie zu führen ist die Maßnahme, die in einer Prüfung am meisten wert ist: Die Frage „warum läuft das System weiter, obwohl dieser Befund seit acht Monaten offen ist" ist beantwortbar, wenn sie hier steht.
 
 Ausgenommen: Art.-5-Treffer. Dort gibt es nichts abzuwägen.
 

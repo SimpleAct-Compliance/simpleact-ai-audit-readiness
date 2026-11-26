@@ -40,7 +40,7 @@ Das kostet Speicherplatz und spart in einer Prüfung Stunden. In einer Vorfallau
 
 Welcher Systemstand war wann in Betrieb. Quelle ist der Änderungsverlauf.
 
-**Zwei Versionen können auseinanderlaufen:** die eigene Produktversion und die Modellversion eines Zulieferers. Bleibt die eigene gleich und hat der Anbieter getauscht, ist das System ein anderes — und das gehört in den Verlauf, obwohl kein eigenes Release stattgefunden hat.
+**Zwei Versionen können auseinanderlaufen:** die eigene Produktversion und die Modellversion eines Zulieferers. Bleibt die eigene gleich und hat der Anbieter getauscht, ist das System ein anderes – und das gehört in den Verlauf, obwohl kein eigenes Release stattgefunden hat.
 
 ### 2 Entscheidungsspur
 
@@ -58,11 +58,11 @@ Die vierte Zeile fehlt fast immer, und sie ist die interessanteste: Ein System l
 
 ### 3 Prüfspur
 
-Die Reihe der eigenen Prüfungen — **einschließlich der ohne Befund**.
+Die Reihe der eigenen Prüfungen – **einschließlich der ohne Befund**.
 
 Eine Zeile „geprüft am 14.5.2026, keine Änderung" ist ein Nachweis. Ein Register ohne solche Zeilen behauptet laufende Pflege; eines mit ihnen belegt sie.
 
-Und die Spalte, die am meisten sagt: **bekannt geworden durch**. Steht dort über Monate nur „Zufall", fehlt kein Feld, sondern ein Verfahren — und genau das ist ein Befund, den eine Prüfung formulieren wird.
+Und die Spalte, die am meisten sagt: **bekannt geworden durch**. Steht dort über Monate nur „Zufall", fehlt kein Feld, sondern ein Verfahren – und genau das ist ein Befund, den eine Prüfung formulieren wird.
 
 ### 4 Nachweisspur
 
@@ -81,13 +81,13 @@ Rückverfolgbarkeit klingt nach Software und ist zu großen Teilen Disziplin:
 | Protokolldatei, an die nur angefügt wird | Prüfspur |
 | Ordnerstruktur je Version | Nachweisspur, mit Aufwand |
 
-Der entscheidende Punkt ist nicht das Werkzeug, sondern die Regel: **Keine Zeile wird geändert, nur neue Zeilen kommen dazu.** Ein Tabellenblatt, in dem Werte überschrieben werden, erzeugt keine Spur — egal wie sorgfältig es gepflegt wird.
+Der entscheidende Punkt ist nicht das Werkzeug, sondern die Regel: **Keine Zeile wird geändert, nur neue Zeilen kommen dazu.** Ein Tabellenblatt, in dem Werte überschrieben werden, erzeugt keine Spur – egal wie sorgfältig es gepflegt wird.
 
 ## Was die Aufsichtsspur betrifft
 
 Für Art. 14 ist die Kennzahl über geänderte Ausgaben der einzige brauchbare Nachweis. Rückverfolgbar wird sie nur als **Reihe**: Ein einzelner Monatswert sagt nichts, zwölf Monatswerte zeigen, ob die Aufsicht nachgelassen hat.
 
-Ein Verlauf, der von 40 auf 3 fällt, ist ein Befund — und zwar einer, den die Organisation selbst hätte finden sollen.
+Ein Verlauf, der von 40 auf 3 fällt, ist ein Befund – und zwar einer, den die Organisation selbst hätte finden sollen.
 
 ## Aufbewahrung
 

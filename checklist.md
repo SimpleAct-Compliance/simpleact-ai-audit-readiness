@@ -6,7 +6,7 @@ Ein Nein ist ein Befund. Es gehört ins [Lückenprotokoll](./templates/evidence-
 
 ## Grundlage
 
-- [ ] Es gibt ein **Suchprotokoll**, das laufend geführt wird — nicht erst zur Vorbereitung erstellt
+- [ ] Es gibt ein **Suchprotokoll**, das laufend geführt wird – nicht erst zur Vorbereitung erstellt
 - [ ] Es gibt eine **Nachweismappe** je System oder je Einsatzzweck
 - [ ] Es gibt eine **übergreifende Seite** mit Systemliste, Suchprotokoll, Zuständigkeiten und systemweiten Verfahren
 - [ ] Es gibt ein **Lückenprotokoll**, und es liegt in der Mappe
@@ -23,7 +23,7 @@ Ein Nein ist ein Befund. Es gehört ins [Lückenprotokoll](./templates/evidence-
 ## Die vier Spuren
 
 - [ ] **Versionsspur:** Änderungsverlauf je System, einschließlich Modellwechsel bei Zulieferern
-- [ ] **Entscheidungsspur:** Einstufung, Freigabe, Art. 6 Abs. 3, Weiterbetrieb, Abschaltung — je mit Person und Datum
+- [ ] **Entscheidungsspur:** Einstufung, Freigabe, Art. 6 Abs. 3, Weiterbetrieb, Abschaltung – je mit Person und Datum
 - [ ] **Prüfspur:** Reihe der Prüfungen, einschließlich der ohne Befund, mit der Spalte **bekannt geworden durch**
 - [ ] **Nachweisspur:** je Nachweis ein Zustand, mit dem Rückweg auf offen
 

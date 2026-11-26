@@ -1,4 +1,4 @@
-# Was wann gilt — und was heute prüfbar ist
+# Was wann gilt – und was heute prüfbar ist
 
 Für eine Prüfungsvorbereitung ist die Fristentabelle keine Rechtskunde, sondern eine Priorisierung: Nach einer Pflicht, die noch nicht anwendbar ist, wird nicht gefragt.
 
@@ -26,7 +26,7 @@ Zwei Dinge, bei denen Warten teuer wird:
 
 **Die vier nicht nachholbaren Abschnitte von Anhang IV.** Entwurfsentscheidungen, Datenherkunft, Testergebnisse, Änderungsverlauf. Sie entstehen laufend oder gar nicht. Für eine Prüfung 2028 muss heute begonnen werden, was 2028 belegt sein soll.
 
-## Wer tatsächlich prüft — und mit welcher Grundlage
+## Wer tatsächlich prüft – und mit welcher Grundlage
 
 | Stelle | Grundlage | Was sie verlangt |
 |---|---|---|
@@ -36,7 +36,7 @@ Zwei Dinge, bei denen Warten teuer wird:
 | Zertifizierer, Prüfer | Auftrag, Normen | je Auftrag |
 | interne Revision | Auftrag | je Auftrag |
 
-Die Reihenfolge ist nach Wahrscheinlichkeit sortiert, nicht nach Strenge. Für die meisten Organisationen kommt die erste Prüfung von einem **Kunden** und die zweite von der Datenschutzaufsicht — die KI-Marktüberwachung wird gerade erst aufgebaut.
+Die Reihenfolge ist nach Wahrscheinlichkeit sortiert, nicht nach Strenge. Für die meisten Organisationen kommt die erste Prüfung von einem **Kunden** und die zweite von der Datenschutzaufsicht – die KI-Marktüberwachung wird gerade erst aufgebaut.
 
 **Folge für die Vorbereitung:** Die Nachweismappe muss zuerst die Fragen beantworten können, die Kunden und Datenschutzaufsichten stellen. Das sind größtenteils DSGVO-Fragen, und sie greifen auf dieselben Register zu.
 
@@ -66,7 +66,7 @@ Sie ersetzen sich nicht. In der Mappe liegen sie getrennt, können aber auf ders
 
 ## Was aus den Fristen für die Lückenpriorisierung folgt
 
-Lücken bei **heute anwendbaren** Pflichten wiegen schwerer als Lücken bei Pflichten, die 2027 greifen — mit der Ausnahme der vier nicht nachholbaren Anhang-IV-Abschnitte.
+Lücken bei **heute anwendbaren** Pflichten wiegen schwerer als Lücken bei Pflichten, die 2027 greifen – mit der Ausnahme der vier nicht nachholbaren Anhang-IV-Abschnitte.
 
 Die vollständige Reihenfolge steht in [Lücken schließen](./gap-remediation-logic.md).
 

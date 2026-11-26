@@ -1,6 +1,6 @@
 # Lücken schließen
 
-Eine Vorbereitung ohne Lückenliste ist keine Vorbereitung. Hier steht, wie Lücken benannt, priorisiert und nachgehalten werden — und welche man bewusst offen lässt.
+Eine Vorbereitung ohne Lückenliste ist keine Vorbereitung. Hier steht, wie Lücken benannt, priorisiert und nachgehalten werden – und welche man bewusst offen lässt.
 
 ## Warum Lücken das Ergebnis sind
 
@@ -25,7 +25,7 @@ Sie verlangen unterschiedliche Behandlung, und das Zusammenwerfen ist der häufi
 | **Zustand fehlt** | Aufsicht ist nicht ausübbar | Maßnahme nötig; Wochen |
 | **Angabe liegt bei einem Dritten** | Anbieter gibt die Modellversion nicht heraus | **nicht selbst schließbar** |
 
-Die vierte Art ist die, die falsch behandelt wird. Sie wird als eigene Lücke geführt und monatelang verschoben — richtig ist: als **Befund gegen den Anbieter** dokumentieren, mit Datum der Anfrage und seiner Antwort, und in die Beschaffung geben. Dann ist sie nicht geschlossen, aber sie ist richtig zugeordnet.
+Die vierte Art ist die, die falsch behandelt wird. Sie wird als eigene Lücke geführt und monatelang verschoben – richtig ist: als **Befund gegen den Anbieter** dokumentieren, mit Datum der Anfrage und seiner Antwort, und in die Beschaffung geben. Dann ist sie nicht geschlossen, aber sie ist richtig zugeordnet.
 
 ## Priorisierung
 
@@ -47,7 +47,7 @@ Daraus ergibt sich eine Reihenfolge, die von der üblichen abweicht:
 | 5 | Art. 4 Schulung fehlt | anwendbar seit 2.2.2025 |
 | 6 | Aufsicht nicht ausübbar | materiell, und die Kennzahl zeigt es |
 | 7 | Einstufungen ohne Begründung oder Annahmen | nachholbar, aber mühsam |
-| 8 | Anhang IV unvollständig | erst ab 2.12.2027 — aber vier Abschnitte nicht nachholbar |
+| 8 | Anhang IV unvollständig | erst ab 2.12.2027 – aber vier Abschnitte nicht nachholbar |
 
 Rang 8 gehört nach unten und ist trotzdem nicht aufschiebbar: Entwurfsentscheidungen, Datenherkunft, Testergebnisse und Änderungsverlauf entstehen laufend oder gar nicht. Was dort heute nicht beginnt, ist 2027 nicht mehr herstellbar.
 
@@ -59,7 +59,7 @@ Rang 8 gehört nach unten und ist trotzdem nicht aufschiebbar: Entwurfsentscheid
 | betroffene Pflicht und Rechtsgrundlage | für die Priorisierung |
 | **Art der Lücke** | bestimmt die Behandlung |
 | **Grund** | unterscheidet erkannt von vergessen |
-| Verantwortlicher — **Person** | eine Abteilung ist keine Zuweisung |
+| Verantwortlicher – **Person** | eine Abteilung ist keine Zuweisung |
 | Termin | |
 | Risiko, wenn offen | für die Entscheidung über Weiterbetrieb |
 | **Verschiebungen** | siehe unten |
@@ -70,7 +70,7 @@ Die Spalte **Grund** ist die wertvollste. „Anbieter liefert die Trainingsdaten
 
 **Verschiebungen.** Wie oft wurde der Termin dieser Lücke verschoben?
 
-Ein Befund, der dreimal verschoben wurde, ist keine offene Aufgabe mehr. Er ist eine **Entscheidung, die niemand ausgesprochen hat** — nämlich die, dass dieser Punkt nicht bearbeitet wird.
+Ein Befund, der dreimal verschoben wurde, ist keine offene Aufgabe mehr. Er ist eine **Entscheidung, die niemand ausgesprochen hat** – nämlich die, dass dieser Punkt nicht bearbeitet wird.
 
 Das gehört sichtbar gemacht und eskaliert, und zwar nicht als Vorwurf: Meist bedeutet es, dass die zuständige Person die Zeit nicht hat. Dann ist die richtige Maßnahme eine Ressourcenentscheidung, nicht eine vierte Terminverschiebung.
 
@@ -92,12 +92,12 @@ Die Frage, die in der Praxis unausgesprochen bleibt: Läuft ein System weiter, o
 
 | Lückenart | Weiterbetrieb |
 |---|---|
-| Art.-5-Treffer | **nein** — nicht abwägbar |
+| Art.-5-Treffer | **nein** – nicht abwägbar |
 | Art. 50 nicht umgesetzt | abwägbar, mit Termin und Entscheidung |
 | Nachweis fehlt | abwägbar |
 | Aufsicht nicht ausübbar | abwägbar, aber materiell riskant |
 
-Außer der ersten Zeile ist alles abwägbar — und jede Abwägung gehört als Entscheidung festgehalten, mit Person und Datum. Das ist Sache der Geschäftsführung, nicht der Compliance.
+Außer der ersten Zeile ist alles abwägbar – und jede Abwägung gehört als Entscheidung festgehalten, mit Person und Datum. Das ist Sache der Geschäftsführung, nicht der Compliance.
 
 ## Nachhalten
 

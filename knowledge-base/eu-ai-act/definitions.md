@@ -14,13 +14,13 @@ Kein Rechtsbegriff, der zentrale Begriff dieses Repositories. Fünf Bestandteile
 | Urheber | gibt es keinen Ansprechpartner |
 | Bezug zur Pflicht | weiß niemand, was er belegt |
 
-Und ein **Zustand**: offen, erbracht, geprüft, freigegeben — mit dem Rückweg auf offen, wenn eine neue Version läuft.
+Und ein **Zustand**: offen, erbracht, geprüft, freigegeben – mit dem Rückweg auf offen, wenn eine neue Version läuft.
 
 ## Zuordenbarkeit
 
 Ein Nachweis ist zuordenbar, wenn aus ihm hervorgeht, **welche Pflicht** er für **welches System** in **welcher Version** belegt.
 
-Das ist die Eigenschaft, die in gewachsenen Ablagen fehlt — und die am billigsten nachzutragen ist: eine Spalte in einer Tabelle, nicht ein Projekt.
+Das ist die Eigenschaft, die in gewachsenen Ablagen fehlt – und die am billigsten nachzutragen ist: eine Spalte in einer Tabelle, nicht ein Projekt.
 
 ## Vorlegbarkeit
 
@@ -33,13 +33,13 @@ Ein Nachweis ist vorlegbar, wenn eine Person, die nicht beteiligt war, ihn in an
 | über eine Stunde | **nicht vorlegbar** |
 | nicht gefunden | Lücke, unabhängig von der Existenz |
 
-Vorlegbarkeit ist keine Eigenschaft des Nachweises, sondern der Ablage. Deshalb ist sie in einem Tag behebbar — und wird trotzdem fast nie geprüft.
+Vorlegbarkeit ist keine Eigenschaft des Nachweises, sondern der Ablage. Deshalb ist sie in einem Tag behebbar – und wird trotzdem fast nie geprüft.
 
 ## Rückverfolgbarkeit
 
 Die Eigenschaft, die Frage beantworten zu können: **Welcher Stand war zu welchem Zeitpunkt in Betrieb, und wer hat auf welcher Grundlage entschieden?**
 
-Sie setzt voraus, dass nichts überschrieben wird. Ein Register, in dem Werte geändert statt fortgeschrieben werden, hat keine Rückverfolgbarkeit — unabhängig davon, wie sorgfältig es gepflegt wird.
+Sie setzt voraus, dass nichts überschrieben wird. Ein Register, in dem Werte geändert statt fortgeschrieben werden, hat keine Rückverfolgbarkeit – unabhängig davon, wie sorgfältig es gepflegt wird.
 
 Ausführlich: [Rückverfolgbarkeit](./review-traceability.md)
 
@@ -57,13 +57,13 @@ Ein Fortschrittsmaß, kein Prüfungsergebnis. Ausführlich: [Reifegrad](./audit-
 
 Die Verwendung, für die ein System **vom Anbieter** vorgesehen ist.
 
-**Die Prüfungsfrage dazu:** Liegt Ihre tatsächliche Verwendung darin? Weicht sie ab, folgt die Frage nach Art. 25 — und das ist die Frage, die den Pflichtenkatalog umdrehen kann.
+**Die Prüfungsfrage dazu:** Liegt Ihre tatsächliche Verwendung darin? Weicht sie ab, folgt die Frage nach Art. 25 – und das ist die Frage, die den Pflichtenkatalog umdrehen kann.
 
 ## Menschliche Aufsicht (Art. 14)
 
 Die Möglichkeit, eine Ausgabe zu verstehen, zu übergehen und das System anzuhalten.
 
-**Die Prüfungsfrage dazu lautet nicht „ist Aufsicht vorgesehen", sondern:** Wie viele Ausgaben wurden im letzten Monat tatsächlich geändert oder verworfen? Das ist der einzige brauchbare Nachweis — alles andere belegt, dass Aufsicht möglich ist.
+**Die Prüfungsfrage dazu lautet nicht „ist Aufsicht vorgesehen", sondern:** Wie viele Ausgaben wurden im letzten Monat tatsächlich geändert oder verworfen? Das ist der einzige brauchbare Nachweis – alles andere belegt, dass Aufsicht möglich ist.
 
 Und sie wird als **Reihe** gebraucht: Ein Verlauf, der von 40 auf 3 fällt, ist ein Befund, den die Organisation selbst hätte finden sollen.
 
@@ -71,13 +71,13 @@ Und sie wird als **Reihe** gebraucht: Ein Verlauf, der von 40 auf 3 fällt, ist 
 
 Eine Änderung nach dem Inverkehrbringen, die die Konformität oder Zweckbestimmung berührt und die der Anbieter nicht vorab bewertet hat.
 
-**Die Prüfungsfrage:** Zeigen Sie mir den Änderungsverlauf — und für jede Änderung, ob die Frage gestellt wurde. Eine Änderungstabelle mit einer Spalte dafür beantwortet das; eine ohne nicht.
+**Die Prüfungsfrage:** Zeigen Sie mir den Änderungsverlauf – und für jede Änderung, ob die Frage gestellt wurde. Eine Änderungstabelle mit einer Spalte dafür beantwortet das; eine ohne nicht.
 
 ## Annahmen
 
 Kein Rechtsbegriff, aber das Feld, das eine erklärbare Einstufung von einer Behauptung unterscheidet.
 
-**Die Prüfungsfrage:** Warum haben Sie so eingestuft? Eine Begründung, die Annahmen ausdrücklich benennt — „wir sind davon ausgegangen, dass der Vorschlag in der Regel geprüft wird" — ist belastbar. Eine ohne klingt wie eine Feststellung und bricht bei der ersten Rückfrage.
+**Die Prüfungsfrage:** Warum haben Sie so eingestuft? Eine Begründung, die Annahmen ausdrücklich benennt – „wir sind davon ausgegangen, dass der Vorschlag in der Regel geprüft wird" – ist belastbar. Eine ohne klingt wie eine Feststellung und bricht bei der ersten Rückfrage.
 
 ## Weiter
 

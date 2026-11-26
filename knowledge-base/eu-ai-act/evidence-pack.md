@@ -1,6 +1,6 @@
 # Die Nachweismappe
 
-Eine Mappe je System oder je Einsatzzweck, die eine Prüfung ohne Rückfragen durchlaufen kann. Nicht alles, was existiert — alles, was gebraucht wird, in der Reihenfolge, in der gefragt wird.
+Eine Mappe je System oder je Einsatzzweck, die eine Prüfung ohne Rückfragen durchlaufen kann. Nicht alles, was existiert – alles, was gebraucht wird, in der Reihenfolge, in der gefragt wird.
 
 ## Aufbau
 
@@ -11,12 +11,12 @@ Eine Mappe je System oder je Einsatzzweck, die eine Prüfung ohne Rückfragen du
 | 3 | **Einstufung** | aktuelle Fassung **und Verlauf**, mit Begründung und Annahmen |
 | 4 | **Pflichtenliste** | je Pflicht: Rechtsgrundlage, Zuständiger, Nachweis, Zustand |
 | 5 | **Nachweise** | je Pflicht, mit Version, Datum, Urheber |
-| 6 | **Zuständigkeit** | Eigentümer, Prüfer, Freigebender — mit Namen und Datum |
+| 6 | **Zuständigkeit** | Eigentümer, Prüfer, Freigebender – mit Namen und Datum |
 | 7 | **Änderungsverlauf** | welcher Stand war wann in Betrieb |
 | 8 | **Prüfprotokolle** | die Reihe der eigenen Prüfungen, auch die ohne Befund |
 | 9 | **Lückenprotokoll** | offene Punkte mit Grund, Person, Termin |
 
-Die Reihenfolge ist nicht beliebig: Eine Prüfung arbeitet von außen nach innen — erst welche Systeme, dann wie eingestuft, dann welche Pflichten, dann welche Nachweise.
+Die Reihenfolge ist nicht beliebig: Eine Prüfung arbeitet von außen nach innen – erst welche Systeme, dann wie eingestuft, dann welche Pflichten, dann welche Nachweise.
 
 ## Warum Abschnitt 9 nicht fehlen darf
 
@@ -34,7 +34,7 @@ Eine benannte Lücke mit Grund, Person und Termin zeigt dagegen ein funktioniere
 | Füllsätze in leeren Abschnitten | sie fallen auf und stellen den Rest in Frage |
 | interne Bewertungen ohne Bezug zur Pflicht | sie erzeugen Nachfragen, die niemand braucht |
 
-Die letzte Zeile ist eine Erfahrungsregel: Was in einer Mappe liegt, wird gelesen. Eine interne Notiz, die ein Problem beschreibt, das nicht Gegenstand der Prüfung ist, erzeugt eine Prüfungsfrage, die es sonst nicht gegeben hätte. Das ist kein Argument für Verschweigen — es ist ein Argument für eine Mappe, die ihrem Zweck entspricht.
+Die letzte Zeile ist eine Erfahrungsregel: Was in einer Mappe liegt, wird gelesen. Eine interne Notiz, die ein Problem beschreibt, das nicht Gegenstand der Prüfung ist, erzeugt eine Prüfungsfrage, die es sonst nicht gegeben hätte. Das ist kein Argument für Verschweigen – es ist ein Argument für eine Mappe, die ihrem Zweck entspricht.
 
 ## Was je Nachweis gebraucht wird
 
@@ -59,7 +59,7 @@ Für vier Pflichten ist ein einzelner Nachweis strukturell ungeeignet, weil die 
 | Testsätze gegen den Modellwechsel | die Folge der Durchläufe mit Abweichungen |
 | menschliche Aufsicht (Art. 14) | die Reihe der Kennzahlen über geänderte Ausgaben |
 
-Ein einzelner aktueller Bericht belegt hier nichts: Er kann am Vortag der Prüfung entstanden sein. Umgekehrt ist eine **Lücke in der Reihe** aussagekräftig — und sie ist schwerer zu erklären als ein fehlender Abschnitt, weil sie zeigt, dass ein Verfahren eingerichtet war und ausgesetzt hat.
+Ein einzelner aktueller Bericht belegt hier nichts: Er kann am Vortag der Prüfung entstanden sein. Umgekehrt ist eine **Lücke in der Reihe** aussagekräftig – und sie ist schwerer zu erklären als ein fehlender Abschnitt, weil sie zeigt, dass ein Verfahren eingerichtet war und ausgesetzt hat.
 
 ## Die Vorlegbarkeitsprobe
 
@@ -70,7 +70,7 @@ Ein einzelner aktueller Bericht belegt hier nichts: Er kann am Vortag der Prüfu
 | 3 | Die Zeit wird gemessen, je Nachweis |
 | 4 | Das Ergebnis wird im Lückenprotokoll vermerkt |
 
-Über eine Stunde heißt: in einer echten Prüfung nicht vorlegbar. Das ist ein Befund über die **Ablage**, nicht über die Arbeit — und er ist mit einer Spalte „Fundort" meist in einem Tag behoben.
+Über eine Stunde heißt: in einer echten Prüfung nicht vorlegbar. Das ist ein Befund über die **Ablage**, nicht über die Arbeit – und er ist mit einer Spalte „Fundort" meist in einem Tag behoben.
 
 ## Was auf das Deckblatt gehört
 
@@ -95,7 +95,7 @@ Je System eine Mappe, plus **eine übergreifende Seite** mit:
 - der Zuständigkeitstabelle
 - den Verfahren, die systemübergreifend gelten (Meldeweg, Schulung, Auslöserprüfung)
 
-Das Suchprotokoll auf dieser Seite ist der wichtigste Einzelteil der ganzen Vorbereitung: Es ist die Antwort auf die erste Frage jeder Prüfung — „zeigen Sie mir alle KI-Systeme" — und es beantwortet sie nicht mit einer Behauptung, sondern mit einem Beleg.
+Das Suchprotokoll auf dieser Seite ist der wichtigste Einzelteil der ganzen Vorbereitung: Es ist die Antwort auf die erste Frage jeder Prüfung – „zeigen Sie mir alle KI-Systeme" – und es beantwortet sie nicht mit einer Behauptung, sondern mit einem Beleg.
 
 ## Weiter
 

@@ -33,7 +33,7 @@ Alles aus minimal und Transparenz, plus:
 
 | Nachweis | Besonderheit |
 |---|---|
-| Betriebsanleitung des Anbieters | liegt vor — ein Nein ist ein Befund gegen den Anbieter |
+| Betriebsanleitung des Anbieters | liegt vor – ein Nein ist ein Befund gegen den Anbieter |
 | Nachweis der Verwendung **nach** Anleitung | Art. 26 |
 | Protokolle | Zeitraum und Aufbewahrung |
 | Aufsichtsnachweis: geänderte Ausgaben je Monat | als **Reihe** |
@@ -90,7 +90,7 @@ Wer sich darauf beruft, hat nicht weniger vorzulegen, sondern anderes:
 | **Übernahmequote**, falls Mustererkennung | gemessen, nicht geschätzt |
 | Person und Datum | |
 
-Die dritte Zeile ist die, an der eine Prüfung ansetzt: Wird ein Vorschlag in 98 von 100 Fällen übernommen, ersetzt er die menschliche Bewertung praktisch — unabhängig davon, was im Ablaufdiagramm steht.
+Die dritte Zeile ist die, an der eine Prüfung ansetzt: Wird ein Vorschlag in 98 von 100 Fällen übernommen, ersetzt er die menschliche Bewertung praktisch – unabhängig davon, was im Ablaufdiagramm steht.
 
 ## Bei GPAI-Nutzung
 
@@ -101,7 +101,7 @@ Für Betreiber keine eigene Pflicht, aber ein Prüfungsgegenstand:
 | Erfüllt der Modellanbieter seine GPAI-Pflichten? | seine Dokumentation, oder der Befund dass sie fehlt |
 | Liegen die Unterlagen vor, auf die Ihre eigene Dokumentation aufbaut? | ja / nein, mit Datum der Anfrage |
 
-Ein Nein ist ein **Befund gegen den Anbieter** und gehört so dokumentiert — mit Datum der Anfrage und seiner Antwort. Ohne Dokumentation wird es ein Befund gegen Sie.
+Ein Nein ist ein **Befund gegen den Anbieter** und gehört so dokumentiert – mit Datum der Anfrage und seiner Antwort. Ohne Dokumentation wird es ein Befund gegen Sie.
 
 ## Weiter
 

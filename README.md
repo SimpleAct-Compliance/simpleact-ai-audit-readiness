@@ -1,6 +1,6 @@
 # Audit-Vorbereitung
 
-**Eine Prüfung fragt nicht, ob Sie etwas haben. Sie fragt, ob Sie es zeigen können — und wie lange das dauert.**
+**Eine Prüfung fragt nicht, ob Sie etwas haben. Sie fragt, ob Sie es zeigen können – und wie lange das dauert.**
 
 Dieses Repository behandelt den Unterschied zwischen einem erreichten Zustand und einem vorzeigbaren. Beides fällt auseinander, und zwar an vorhersehbaren Stellen.
 
@@ -27,7 +27,7 @@ Nicht Vollständigkeit. Drei andere Dinge:
 
 **Rückverfolgbarkeit.** Welcher Stand war wann in Betrieb, wer hat was entschieden, und auf welcher Grundlage. Das ist die Frage, die am häufigsten gestellt und am seltensten beantwortet wird.
 
-**Vorlegbarkeit.** Ein Nachweis, der nicht in annehmbarer Zeit auffindbar ist, existiert — vorliegen tut er nicht.
+**Vorlegbarkeit.** Ein Nachweis, der nicht in annehmbarer Zeit auffindbar ist, existiert – vorliegen tut er nicht.
 
 Ausführlich: [Die Nachweismappe](./knowledge-base/eu-ai-act/evidence-pack.md) · [Rückverfolgbarkeit](./knowledge-base/eu-ai-act/review-traceability.md)
 
@@ -42,11 +42,11 @@ Jemand, der nicht beteiligt war, fordert drei Nachweise an. Die Zeit wird gemess
 | **über eine Stunde** | **in einer echten Prüfung nicht vorlegbar** |
 | nicht gefunden | Lücke, unabhängig davon ob der Nachweis existiert |
 
-Diese Probe sagt mehr über die Prüfungsfestigkeit als jede Vollständigkeitszählung — und sie ist die einzige Maßnahme in diesem Repository, die man vor dem Mittagessen erledigen kann.
+Diese Probe sagt mehr über die Prüfungsfestigkeit als jede Vollständigkeitszählung – und sie ist die einzige Maßnahme in diesem Repository, die man vor dem Mittagessen erledigen kann.
 
 ## Was ein Reifegrad nicht misst
 
-Ein Audit-Reifegrad, der aus Vollständigkeitssignalen berechnet wird, misst, **wie viel erfasst ist** — nicht, **wie richtig es ist**.
+Ein Audit-Reifegrad, der aus Vollständigkeitssignalen berechnet wird, misst, **wie viel erfasst ist** – nicht, **wie richtig es ist**.
 
 | Was er zeigt | Was er nicht zeigt |
 |---|---|
@@ -101,10 +101,10 @@ Maschinenlesbar: [framework/simpleact-framework.json](./framework/simpleact-fram
 
 ## Davor
 
-- [Prüfliste AI Act](https://github.com/SimpleAct-Compliance/simpleact-ai-act-checklist) — der Zustand selbst
-- [KI-Inventar](https://github.com/SimpleAct-Compliance/simpleact-ai-system-inventory) — ohne Register prüft man Stichproben
-- [Dokumentationsvorlage](https://github.com/SimpleAct-Compliance/simpleact-ai-act-documentation-template) — Anhang IV
-- [Governance-Rahmenwerk](https://github.com/SimpleAct-Compliance/simpleact-ai-governance-framework) — der Zusammenhang
+- [Prüfliste AI Act](https://github.com/SimpleAct-Compliance/simpleact-ai-act-checklist) – der Zustand selbst
+- [KI-Inventar](https://github.com/SimpleAct-Compliance/simpleact-ai-system-inventory) – ohne Register prüft man Stichproben
+- [Dokumentationsvorlage](https://github.com/SimpleAct-Compliance/simpleact-ai-act-documentation-template) – Anhang IV
+- [Governance-Rahmenwerk](https://github.com/SimpleAct-Compliance/simpleact-ai-governance-framework) – der Zusammenhang
 
 ## In Software umsetzen
 
@@ -112,4 +112,4 @@ Maschinenlesbar: [framework/simpleact-framework.json](./framework/simpleact-fram
 
 ## Stand und Lizenz
 
-Zuletzt aktualisiert: 2026-10-03 · MIT — frei nutzbar, auch kommerziell. Keine Rechtsberatung.
+Zuletzt aktualisiert: 2026-11-26 · MIT – frei nutzbar, auch kommerziell. Keine Rechtsberatung.

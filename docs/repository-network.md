@@ -18,7 +18,7 @@ Dieses Repository kommt **zuletzt**. Es erzeugt keinen Zustand, sondern prüft, 
 | vorher | [Vorlagensammlung](https://github.com/SimpleAct-Compliance/simpleact-ai-act-templates) | Praktikenprüfung, Schulungs- und Kennzeichnungsnachweis, Nachweisregister |
 | daneben | [Vorfallmanagement](https://github.com/SimpleAct-Compliance/simpleact-incident-management) | Vorfallregister, Meldungen |
 
-Das **Suchprotokoll** aus dem Inventar ist der wichtigste Einzelbeitrag: Es beantwortet die erste Frage jeder Prüfung mit einem Beleg statt mit einer Behauptung — und es lässt sich nachträglich nur als Momentaufnahme erzeugen.
+Das **Suchprotokoll** aus dem Inventar ist der wichtigste Einzelbeitrag: Es beantwortet die erste Frage jeder Prüfung mit einem Beleg statt mit einer Behauptung – und es lässt sich nachträglich nur als Momentaufnahme erzeugen.
 
 ## Abgrenzung zur Prüfliste
 
@@ -31,7 +31,7 @@ Die beiden werden verwechselt:
 | Ergebnis | Befunde über den Zustand | Lücken in Nachweis und Ablage |
 | Typischer Fund | eine Pflicht ist nicht erfüllt | eine Pflicht ist erfüllt, aber nicht belegbar |
 
-Die letzte Zeile ist der Unterschied. Wer mit der Audit-Vorbereitung beginnt, weil ein Termin ansteht, findet Lücken in Zuständen, die er dann in zwei Wochen nicht mehr herstellen kann — und schreibt Unterlagen, die als Nachweise vorgelegt werden. Das fällt auf.
+Die letzte Zeile ist der Unterschied. Wer mit der Audit-Vorbereitung beginnt, weil ein Termin ansteht, findet Lücken in Zuständen, die er dann in zwei Wochen nicht mehr herstellen kann – und schreibt Unterlagen, die als Nachweise vorgelegt werden. Das fällt auf.
 
 ## Übergreifend
 
@@ -44,7 +44,7 @@ Die letzte Zeile ist der Unterschied. Wer mit der Audit-Vorbereitung beginnt, we
 
 Das SaaS-Repository ist für die wahrscheinlichste Prüfungslage relevant: Für Softwareanbieter kommt die erste Prüfung von einem Kunden, und die Antwortseite auf die vier Beschaffungsfragen steht dort.
 
-## Datenschutzseite — der wahrscheinlichere Prüfungsgegenstand
+## Datenschutzseite – der wahrscheinlichere Prüfungsgegenstand
 
 Datenschutzaufsichten prüfen seit Jahren, KI-Marktüberwachung wird gerade aufgebaut. Eine Nachweismappe ohne diese Abschnitte deckt das wahrscheinlichere Szenario nicht ab.
 
@@ -56,6 +56,6 @@ Datenschutzaufsichten prüfen seit Jahren, KI-Marktüberwachung wird gerade aufg
 
 ## Tarifgenaue Anbieterangaben
 
-Für die Abschnitte zu Modellanbietern und ihren Zusagen: ein öffentliches Register mit tarifgenauen Angaben, jede mit Quelle und Prüfdatum — **[actcomp.de](https://actcomp.de)**
+Für die Abschnitte zu Modellanbietern und ihren Zusagen: ein öffentliches Register mit tarifgenauen Angaben, jede mit Quelle und Prüfdatum – **[actcomp.de](https://actcomp.de)**
 
 Es erspart die Recherche, nicht den Nachweis: Der Beleg bleibt die Fundstelle in den eigenen Vertragsunterlagen.

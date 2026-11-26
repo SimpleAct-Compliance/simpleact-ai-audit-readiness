@@ -1,6 +1,6 @@
 # Vorlage: Audit-Vorbereitung
 
-Durchgehen, bevor eine Prüfung ansteht — und einmal im Quartal, damit sie nicht ansteht und überrascht.
+Durchgehen, bevor eine Prüfung ansteht – und einmal im Quartal, damit sie nicht ansteht und überrascht.
 
 Ein Nein ist ein Befund und gehört ins [Lückenprotokoll](./evidence-gap-log.md), nicht in diese Liste.
 
@@ -23,7 +23,7 @@ Ohne Suchprotokoll ist jede Vollständigkeitsangabe eine Behauptung. Das ist der
 ## 2 Rolle
 
 - [ ] Je Einsatzzweck ist die Rolle bestimmt, **mit Begründung**
-- [ ] **Art. 25 geprüft**, mit Datum und Ergebnis — auch bei Nein
+- [ ] **Art. 25 geprüft**, mit Datum und Ergebnis – auch bei Nein
 - [ ] Die Frage ist je System beantwortet: Berührt die Ausgabe Beschäftigung, Bildung, Kreditwürdigkeit, Strafverfolgung, Migration, Justiz, wesentliche Dienstleistungen oder kritische Infrastruktur?
 - [ ] Bei Anbieterrolle: die fünf zusätzlichen Pflichtenbereiche sind bekannt und zugewiesen
 
@@ -34,7 +34,7 @@ Ohne Suchprotokoll ist jede Vollständigkeitsangabe eine Behauptung. Das ist der
 - [ ] **Art. 4**: Schulungsnachweis mit **Inhaltsangabe**, nicht nur Teilnahme
 - [ ] Art. 4: der Personenkreis stimmt mit dem Inventar überein
 - [ ] **Art. 50**: Kennzeichnungsnachweis je Fall, mit Datum **und Produktversion**
-- [ ] Art. 50: Nachweis **je Ansicht** — Desktop, Mobil, eingebettet, Benachrichtigungen
+- [ ] Art. 50: Nachweis **je Ansicht** – Desktop, Mobil, eingebettet, Benachrichtigungen
 
 Die zweite Zeile wird vergessen: Eine dokumentierte Abschaltentscheidung ohne Nachweis der Umsetzung ist die unangenehmste Konstellation in einer Prüfung.
 
@@ -91,7 +91,7 @@ Die zweite Zeile wird vergessen: Eine dokumentierte Abschaltentscheidung ohne Na
 
 Ein Verlauf, der von 40 auf 3 fällt, ist ein Befund, den die Organisation selbst hätte finden sollen.
 
-## 9 DSGVO — der wahrscheinlichere Prüfungsgegenstand
+## 9 DSGVO – der wahrscheinlichere Prüfungsgegenstand
 
 - [ ] Eintrag im **Verarbeitungsverzeichnis** je System mit Personenbezug
 - [ ] **Rechtsgrundlage** je Verarbeitung, auch für Eingabe- und Trainingsverarbeitung
@@ -107,7 +107,7 @@ Ein Verlauf, der von 40 auf 3 fällt, ist ein Befund, den die Organisation selbs
 
 - [ ] Eine Seite beantwortet die vier Beschaffungsfragen, mit **Fundstellen** und Prüfdatum
 - [ ] Sie nennt Modell, Anbieter und Version
-- [ ] Sie sagt, ob Daten zum Training verwendet werden — **mit Fundstelle**
+- [ ] Sie sagt, ob Daten zum Training verwendet werden – **mit Fundstelle**
 - [ ] Sie sagt, wie über Modelländerungen informiert wird
 - [ ] Nirgends steht, das Produkt oder Unternehmen sei „AI-Act-konform"
 
@@ -118,7 +118,7 @@ Ein Verlauf, der von 40 auf 3 fällt, ist ein Befund, den die Organisation selbs
 - [ ] Die Spalte **Verschiebungen** ist gefüllt
 - [ ] Mehrfach verschobene Lücken sind eskaliert
 - [ ] Bewusst offen gelassene Lücken tragen eine **Entscheidung** mit Person und Datum
-- [ ] Lücken, die bei Dritten liegen, sind als Befund gegen den Anbieter geführt — mit Datum der Anfrage
+- [ ] Lücken, die bei Dritten liegen, sind als Befund gegen den Anbieter geführt – mit Datum der Anfrage
 
 ## 12 Mappe und Gespräch
 

@@ -67,7 +67,7 @@
     "Art. 4 Schulung fehlt",
     "Aufsicht nicht ausübbar",
     "Einstufungen ohne Begründung oder Annahmen",
-    "Anhang IV unvollständig — spätere Frist, aber vier Abschnitte nicht nachholbar"
+    "Anhang IV unvollständig – spätere Frist, aber vier Abschnitte nicht nachholbar"
   ],
   "missing_column": {
     "column": "Verschiebungen",
@@ -80,7 +80,7 @@
       "ob ein Nachweis die Pflicht belegt, die er belegen soll",
       "ob die Zuständigen die Zeit haben",
       "ob Aufsicht tatsächlich ausgeübt wird",
-      "ob das Register vollständig ist — er rechnet nur über die erfassten Systeme"
+      "ob das Register vollständig ist – er rechnet nur über die erfassten Systeme"
     ],
     "honest_construction": [
       "zwei Zahlen statt einer: Erfassungsgrad und offene Lücken",
@@ -111,7 +111,7 @@
   ],
   "auditable_today": {
     "2025-02-02": ["Art. 5 verbotene Praktiken", "Art. 4 KI-Kompetenz"],
-    "2025-08-02": ["GPAI — beim Modellanbieter"],
+    "2025-08-02": ["GPAI – beim Modellanbieter"],
     "2026-08-02": ["Art. 50 Transparenz"],
     "2026-12-02": ["Zwei neue verbotene Praktiken nach Art. 5 Buchst. ba und bb", "Ende der Übergangsfrist für die Markierung nach Art. 50 Abs. 2 bei Bestandssystemen"]
   },
